@@ -11,6 +11,12 @@ Thanks!
 
 <i id="updatenotice">This list was last checked on 11/22/2026, and had no changes.</i>
 
+## Recent and upcoming exam changes
+### Will be retired on 2/1/2027:
+<ul>
+<li><a href="https://docs.microsoft.com/en-us/learn/certifications/exams/az-400" title="Exam AZ-400: Designing and Implementing Microsoft DevOps Solutions">Exam AZ-400: Designing and Implementing Microsoft DevOps Solutions</a></li>
+</ul>
+
 ## Sections
 
 <ul>
